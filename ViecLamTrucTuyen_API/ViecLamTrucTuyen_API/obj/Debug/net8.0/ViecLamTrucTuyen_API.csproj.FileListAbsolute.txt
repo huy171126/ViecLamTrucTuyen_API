@@ -1,0 +1,6 @@
+C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net8.0\ViecLamTrucTuyen_API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net8.0\ViecLamTrucTuyen_API.AssemblyInfoInputs.cache
+C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net8.0\ViecLamTrucTuyen_API.AssemblyInfo.cs
+C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net8.0\ViecLamTrucTuyen_API.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net8.0\ViecLamTrucTuyen_API.MvcApplicationPartsAssemblyInfo.cache
