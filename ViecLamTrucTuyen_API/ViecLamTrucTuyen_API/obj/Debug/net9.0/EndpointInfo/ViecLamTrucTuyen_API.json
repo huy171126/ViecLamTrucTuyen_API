@@ -5,71 +5,594 @@
     "version": "1.0"
   },
   "paths": {
-    "/WeatherForecast": {
-      "get": {
+    "/api/dang-nhap/dang-ky": {
+      "post": {
         "tags": [
-          "WeatherForecast"
+          "DangNhap"
         ],
-        "operationId": "GetWeatherForecast",
         "responses": {
           "200": {
-            "description": "OK",
-            "content": {
-              "text/plain": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
-                }
-              },
-              "application/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
-                }
-              },
-              "text/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/WeatherForecast"
-                  }
-                }
-              }
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/dang-nhap/dang-nhap": {
+      "post": {
+        "tags": [
+          "DangNhap"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/dang-nhap/dang-xuat": {
+      "post": {
+        "tags": [
+          "DangNhap"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/dang-nhap/thong-tin": {
+      "get": {
+        "tags": [
+          "DangNhap"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/dang-nhap/doi-mat-khau": {
+      "post": {
+        "tags": [
+          "DangNhap"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/thong-tin": {
+      "get": {
+        "tags": [
+          "NhaTuyenDung"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/{id}": {
+      "get": {
+        "tags": [
+          "NhaTuyenDung"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
             }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/cap-nhat": {
+      "post": {
+        "tags": [
+          "NhaTuyenDung"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/ho-so-ung-tuyen": {
+      "get": {
+        "tags": [
+          "QuanLyHoSoUngTuyen"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/ho-so-ung-tuyen/{id}": {
+      "get": {
+        "tags": [
+          "QuanLyHoSoUngTuyen"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/ho-so-ung-tuyen/theo-tin/{viecLamId}": {
+      "get": {
+        "tags": [
+          "QuanLyHoSoUngTuyen"
+        ],
+        "parameters": [
+          {
+            "name": "viecLamId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/ho-so-ung-tuyen/cap-nhat-trang-thai/{id}": {
+      "post": {
+        "tags": [
+          "QuanLyHoSoUngTuyen"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/tin-tuyen-dung": {
+      "get": {
+        "tags": [
+          "QuanLyTinTuyenDung"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/tin-tuyen-dung/{id}": {
+      "get": {
+        "tags": [
+          "QuanLyTinTuyenDung"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/tin-tuyen-dung/dang-tin": {
+      "post": {
+        "tags": [
+          "QuanLyTinTuyenDung"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/tin-tuyen-dung/cap-nhat/{id}": {
+      "post": {
+        "tags": [
+          "QuanLyTinTuyenDung"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/nha-tuyen-dung/tin-tuyen-dung/xoa/{id}": {
+      "post": {
+        "tags": [
+          "QuanLyTinTuyenDung"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Test": {
+      "get": {
+        "tags": [
+          "Test"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Test/hello": {
+      "get": {
+        "tags": [
+          "Test"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ung-tuyen": {
+      "get": {
+        "tags": [
+          "UngTuyen"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ung-tuyen/{id}": {
+      "get": {
+        "tags": [
+          "UngTuyen"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ung-tuyen/gui-ho-so": {
+      "post": {
+        "tags": [
+          "UngTuyen"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ung-tuyen/huy/{id}": {
+      "post": {
+        "tags": [
+          "UngTuyen"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ung-vien/thong-tin": {
+      "get": {
+        "tags": [
+          "UngVien"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ung-vien/{id}": {
+      "get": {
+        "tags": [
+          "UngVien"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ung-vien/cap-nhat": {
+      "post": {
+        "tags": [
+          "UngVien"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam": {
+      "get": {
+        "tags": [
+          "ViecLam"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam/{id}": {
+      "get": {
+        "tags": [
+          "ViecLam"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam/tim-kiem": {
+      "get": {
+        "tags": [
+          "ViecLam"
+        ],
+        "parameters": [
+          {
+            "name": "tuKhoa",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam/loc": {
+      "get": {
+        "tags": [
+          "ViecLam"
+        ],
+        "parameters": [
+          {
+            "name": "diaDiem",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "luongToiThieu",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "format": "double"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam-da-luu": {
+      "get": {
+        "tags": [
+          "ViecLamDaLuu"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam-da-luu/kiem-tra/{viecLamId}": {
+      "get": {
+        "tags": [
+          "ViecLamDaLuu"
+        ],
+        "parameters": [
+          {
+            "name": "viecLamId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam-da-luu/them/{viecLamId}": {
+      "post": {
+        "tags": [
+          "ViecLamDaLuu"
+        ],
+        "parameters": [
+          {
+            "name": "viecLamId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/viec-lam-da-luu/bo-luu/{viecLamId}": {
+      "post": {
+        "tags": [
+          "ViecLamDaLuu"
+        ],
+        "parameters": [
+          {
+            "name": "viecLamId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
           }
         }
       }
     }
   },
-  "components": {
-    "schemas": {
-      "WeatherForecast": {
-        "type": "object",
-        "properties": {
-          "date": {
-            "type": "string",
-            "format": "date"
-          },
-          "temperatureC": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "temperatureF": {
-            "type": "integer",
-            "format": "int32",
-            "readOnly": true
-          },
-          "summary": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      }
-    }
-  }
+  "components": { }
 }

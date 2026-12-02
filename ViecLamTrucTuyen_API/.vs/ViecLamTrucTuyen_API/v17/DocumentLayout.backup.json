@@ -1,12 +1,173 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\quanlyhosoungtuyencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\quanlyhosoungtuyencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\quanlytintuyendungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\quanlytintuyendungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\nhatuyendungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\nhatuyendungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\ungtuyencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\ungtuyencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\vieclamdaluucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\vieclamdaluucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\vieclamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\vieclamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\ungviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\ungviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|c:\\users\\dell\\downloads\\btl_api\\vieclamtructuyen_api\\vieclamtructuyen_api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352B33E2-B9D8-4B86-B902-D70D393D3CC9}|ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API.csproj|solutionrelative:vieclamtructuyen_api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuanLyHoSoUngTuyenController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\QuanLyHoSoUngTuyenController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\QuanLyHoSoUngTuyenController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\QuanLyHoSoUngTuyenController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\QuanLyHoSoUngTuyenController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:09:32.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLyTinTuyenDungController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\QuanLyTinTuyenDungController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\QuanLyTinTuyenDungController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\QuanLyTinTuyenDungController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\QuanLyTinTuyenDungController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:09:07.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NhaTuyenDungController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\NhaTuyenDungController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\NhaTuyenDungController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\NhaTuyenDungController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\NhaTuyenDungController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:08:36.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UngTuyenController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\UngTuyenController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\UngTuyenController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\UngTuyenController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\UngTuyenController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:08:13.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViecLamDaLuuController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\ViecLamDaLuuController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\ViecLamDaLuuController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\ViecLamDaLuuController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\ViecLamDaLuuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:07:49.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ViecLamController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\ViecLamController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\ViecLamController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\ViecLamController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\ViecLamController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:07:17.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UngVienController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\UngVienController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\UngVienController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\UngVienController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\UngVienController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:06:56.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DangNhapController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\DangNhapController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\DangNhapController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\DangNhapController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\DangNhapController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:06:28.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "ViecLamTrucTuyen_API\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\BTL_API\\ViecLamTrucTuyen_API\\ViecLamTrucTuyen_API\\Controllers\\TestController.cs",
+              "RelativeToolTip": "ViecLamTrucTuyen_API\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T03:46:02.642Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

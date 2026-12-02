@@ -1,23 +1,443 @@
 [
   {
-    "ContainingType": "ViecLamTrucTuyen_API.Controllers.WeatherForecastController",
-    "Method": "Get",
-    "RelativePath": "WeatherForecast",
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.DangNhapController",
+    "Method": "DangKy",
+    "RelativePath": "api/dang-nhap/dang-ky",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.DangNhapController",
+    "Method": "DangNhap",
+    "RelativePath": "api/dang-nhap/dang-nhap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.DangNhapController",
+    "Method": "DangXuat",
+    "RelativePath": "api/dang-nhap/dang-xuat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.DangNhapController",
+    "Method": "DoiMatKhau",
+    "RelativePath": "api/dang-nhap/doi-mat-khau",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.DangNhapController",
+    "Method": "LayThongTinTaiKhoan",
+    "RelativePath": "api/dang-nhap/thong-tin",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
-    "ReturnTypes": [
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.NhaTuyenDungController",
+    "Method": "LayChiTietNhaTuyenDung",
+    "RelativePath": "api/nha-tuyen-dung/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[ViecLamTrucTuyen_API.WeatherForecast, ViecLamTrucTuyen_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
       }
     ],
-    "EndpointName": "GetWeatherForecast"
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.NhaTuyenDungController",
+    "Method": "CapNhatThongTin",
+    "RelativePath": "api/nha-tuyen-dung/cap-nhat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyHoSoUngTuyenController",
+    "Method": "LayDanhSachHoSo",
+    "RelativePath": "api/nha-tuyen-dung/ho-so-ung-tuyen",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyHoSoUngTuyenController",
+    "Method": "LayChiTietHoSo",
+    "RelativePath": "api/nha-tuyen-dung/ho-so-ung-tuyen/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyHoSoUngTuyenController",
+    "Method": "CapNhatTrangThai",
+    "RelativePath": "api/nha-tuyen-dung/ho-so-ung-tuyen/cap-nhat-trang-thai/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyHoSoUngTuyenController",
+    "Method": "LayHoSoTheoTin",
+    "RelativePath": "api/nha-tuyen-dung/ho-so-ung-tuyen/theo-tin/{viecLamId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "viecLamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.NhaTuyenDungController",
+    "Method": "LayThongTinNhaTuyenDung",
+    "RelativePath": "api/nha-tuyen-dung/thong-tin",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyTinTuyenDungController",
+    "Method": "LayDanhSachTin",
+    "RelativePath": "api/nha-tuyen-dung/tin-tuyen-dung",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyTinTuyenDungController",
+    "Method": "LayChiTietTin",
+    "RelativePath": "api/nha-tuyen-dung/tin-tuyen-dung/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyTinTuyenDungController",
+    "Method": "CapNhatTin",
+    "RelativePath": "api/nha-tuyen-dung/tin-tuyen-dung/cap-nhat/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyTinTuyenDungController",
+    "Method": "DangTin",
+    "RelativePath": "api/nha-tuyen-dung/tin-tuyen-dung/dang-tin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.QuanLyTinTuyenDungController",
+    "Method": "XoaTin",
+    "RelativePath": "api/nha-tuyen-dung/tin-tuyen-dung/xoa/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.TestController",
+    "Method": "Get",
+    "RelativePath": "api/Test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.TestController",
+    "Method": "Hello",
+    "RelativePath": "api/Test/hello",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.UngTuyenController",
+    "Method": "LayDanhSachDaUngTuyen",
+    "RelativePath": "api/ung-tuyen",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.UngTuyenController",
+    "Method": "LayChiTietUngTuyen",
+    "RelativePath": "api/ung-tuyen/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.UngTuyenController",
+    "Method": "GuiHoSoUngTuyen",
+    "RelativePath": "api/ung-tuyen/gui-ho-so",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.UngTuyenController",
+    "Method": "HuyUngTuyen",
+    "RelativePath": "api/ung-tuyen/huy/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.UngVienController",
+    "Method": "LayThongTinUngVien",
+    "RelativePath": "api/ung-vien/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.UngVienController",
+    "Method": "CapNhatThongTin",
+    "RelativePath": "api/ung-vien/cap-nhat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.UngVienController",
+    "Method": "LayThongTinCaNhan",
+    "RelativePath": "api/ung-vien/thong-tin",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamController",
+    "Method": "LayDanhSachViecLam",
+    "RelativePath": "api/viec-lam",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamDaLuuController",
+    "Method": "LayDanhSachViecLamDaLuu",
+    "RelativePath": "api/viec-lam-da-luu",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamDaLuuController",
+    "Method": "BoLuuViecLam",
+    "RelativePath": "api/viec-lam-da-luu/bo-luu/{viecLamId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "viecLamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamDaLuuController",
+    "Method": "KiemTraDaLuu",
+    "RelativePath": "api/viec-lam-da-luu/kiem-tra/{viecLamId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "viecLamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamDaLuuController",
+    "Method": "LuuViecLam",
+    "RelativePath": "api/viec-lam-da-luu/them/{viecLamId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "viecLamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamController",
+    "Method": "LayChiTietViecLam",
+    "RelativePath": "api/viec-lam/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamController",
+    "Method": "LocViecLam",
+    "RelativePath": "api/viec-lam/loc",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "diaDiem",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "luongToiThieu",
+        "Type": "System.Nullable\u00601[[System.Decimal, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ViecLamTrucTuyen_API.Controllers.ViecLamController",
+    "Method": "TimKiemViecLam",
+    "RelativePath": "api/viec-lam/tim-kiem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tuKhoa",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

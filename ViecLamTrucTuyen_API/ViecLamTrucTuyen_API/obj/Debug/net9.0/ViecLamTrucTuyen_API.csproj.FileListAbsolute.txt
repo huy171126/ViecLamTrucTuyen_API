@@ -33,3 +33,4 @@ C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\De
 C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net9.0\ViecLamTrucTuyen_API.pdb
 C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net9.0\ViecLamTrucTuyen_API.genruntimeconfig.cache
 C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net9.0\ref\ViecLamTrucTuyen_API.dll
+C:\Users\DELL\Downloads\BTL_API\ViecLamTrucTuyen_API\ViecLamTrucTuyen_API\obj\Debug\net9.0\ViecLamTrucTuyen_API.sourcelink.json

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ViecLamTrucTuyen_API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a634695e6428424dddffc6b618077fd7b56b8fb9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ViecLamTrucTuyen_API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ViecLamTrucTuyen_API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
